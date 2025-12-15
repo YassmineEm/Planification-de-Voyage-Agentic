@@ -1,0 +1,9 @@
+langchain
+langchain-community
+langchain-core
+mcp
+fastapi
+uvicorn
+streamlit
+python-dotenv
+requests
